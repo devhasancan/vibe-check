@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="uT7-ro-f2n">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="OBB-fj-1JA">
+            <objects>
+                <viewController id="uT7-ro-f2n" customClass="ViewController" customModule="Vibe_Check" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Wg7-Yz-3p8">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Kka-TF-dz3">
+                                <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="55" translatesAutoresizingMaskIntoConstraints="NO" id="2zE-RL-tdj">
+                                        <rect key="frame" x="0.0" y="0.0" width="440" height="880"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="😐" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aHG-B6-RiT">
+                                                <rect key="frame" x="166" y="0.0" width="108" height="670"/>
+                                                <directionalEdgeInsets key="directionalLayoutMargins" top="8" leading="8" bottom="8" trailing="8"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="100"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="How do people feel about..." textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="VGJ-8F-ria">
+                                                <rect key="frame" x="0.0" y="725" width="440" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="B5X-7V-M2H"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                            </textField>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ezp-me-S4a">
+                                                <rect key="frame" x="170" y="830" width="100" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="T5J-mM-hjB"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                                <state key="normal" title="Predict!">
+                                                    <color key="titleColor" red="0.15686274510000001" green="0.66666666669999997" blue="0.75294117650000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <connections>
+                                                    <action selector="predictPressed:" destination="uT7-ro-f2n" eventType="touchUpInside" id="LHH-3u-xSz"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="VGJ-8F-ria" firstAttribute="leading" secondItem="2zE-RL-tdj" secondAttribute="leading" id="22h-tQ-RPc"/>
+                                            <constraint firstAttribute="trailing" secondItem="VGJ-8F-ria" secondAttribute="trailing" id="S4D-0X-Pln"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.45085787770000002" green="0.98829740290000001" blue="0.83763033149999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="2zE-RL-tdj" firstAttribute="leading" secondItem="Kka-TF-dz3" secondAttribute="leading" id="6ZT-cV-1Rt"/>
+                                    <constraint firstAttribute="bottomMargin" secondItem="2zE-RL-tdj" secondAttribute="bottom" id="BNS-39-sVc"/>
+                                    <constraint firstAttribute="trailing" secondItem="2zE-RL-tdj" secondAttribute="trailing" id="ODZ-iS-q7W"/>
+                                    <constraint firstItem="2zE-RL-tdj" firstAttribute="top" secondItem="Kka-TF-dz3" secondAttribute="top" id="SYY-9S-i3s"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ShD-JC-sQk"/>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Kka-TF-dz3" firstAttribute="trailing" secondItem="ShD-JC-sQk" secondAttribute="trailing" id="GcY-vn-oQ5"/>
+                            <constraint firstItem="Kka-TF-dz3" firstAttribute="leading" secondItem="ShD-JC-sQk" secondAttribute="leading" id="I32-we-AeC"/>
+                            <constraint firstItem="Kka-TF-dz3" firstAttribute="top" secondItem="Wg7-Yz-3p8" secondAttribute="top" id="PjI-0G-X3Z"/>
+                            <constraint firstItem="Kka-TF-dz3" firstAttribute="bottom" secondItem="Wg7-Yz-3p8" secondAttribute="bottom" id="QTA-l7-qne"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="backgroundView" destination="Kka-TF-dz3" id="LlX-Bb-SLv"/>
+                        <outlet property="sentimentLabel" destination="aHG-B6-RiT" id="qvx-HK-FZa"/>
+                        <outlet property="textField" destination="VGJ-8F-ria" id="bfX-e2-QMx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7lj-1p-MpD" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="54" y="20"/>
+        </scene>
+    </scenes>
+</document>
